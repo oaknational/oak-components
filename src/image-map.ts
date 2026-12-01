@@ -204,6 +204,8 @@ export const icons = {
     "v1794928694/design-kit/icons/subject/subject-spelling_veiz7q.svg",
   "subject-swimming":
     "v1794928694/design-kit/icons/subject/subject-swimming_wwzlew.svg",
+  // Temporary alias
+  "swimming": "v1794928694/design-kit/icons/subject/subject-swimming_wwzlew.svg",
   "subject-theology":
     "v1794928694/design-kit/icons/subject/subject-theology_prwe4f.svg",
   "subject-therapy":
