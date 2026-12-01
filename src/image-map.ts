@@ -205,7 +205,7 @@ export const icons = {
   "subject-swimming":
     "v1794928694/design-kit/icons/subject/subject-swimming_wwzlew.svg",
   // Temporary alias
-  "swimming": "v1794928694/design-kit/icons/subject/subject-swimming_wwzlew.svg",
+  swimming: "v1794928694/design-kit/icons/subject/subject-swimming_wwzlew.svg",
   "subject-theology":
     "v1794928694/design-kit/icons/subject/subject-theology_prwe4f.svg",
   "subject-therapy":
@@ -360,6 +360,8 @@ export const icons = {
     "v1794928770/design-kit/icons/teaching-resources/ai-creation_lv1qc6.svg",
   "ai-lesson-plan":
     "v1794928770/design-kit/icons/teaching-resources/ai-lesson-plan_cv0vgs.svg",
+  "ai-teaching-resources":
+    "v1796141087/design-kit/icons/teaching-resources/ai-teaching-resources_aeqdrs.svg",
   "curriculum-aligned":
     "v1794928770/design-kit/icons/teaching-resources/curriculum-aligned_whyfhl.svg",
   "curriculum-plan":
@@ -368,6 +370,8 @@ export const icons = {
     "v1796047699/design-kit/icons/teaching-resources/spreadsheet_bd3ymo.svg",
   "lesson-plan":
     "v1794928770/design-kit/icons/teaching-resources/lesson-plan_fo18u1.svg",
+  "media-clips":
+    "v1796141087/design-kit/icons/teaching-resources/media-clips_rfwdaw.svg",
   media: "v1794928770/design-kit/icons/teaching-resources/media_leqrpi.svg",
   quiz: "v1794928770/design-kit/icons/teaching-resources/quiz_u4dbuj.svg",
   "resources-folder":
