@@ -10,12 +10,12 @@ import {
 } from "@/components/layout-and-structure/OakFlex";
 
 type SlideContainerProps = {
-  activeIndex: number;
+  $activeIndex: number;
 } & OakFlexProps;
 
 const SlideContainer = styled(OakFlex)<SlideContainerProps>`
   width: 100%;
-  transform: translateX(${(props) => -props.activeIndex * 100}%);
+  transform: translateX(${(props) => -props.$activeIndex * 100}%);
 
   @media (prefers-reduced-motion) {
     transition: none;
@@ -70,7 +70,10 @@ export const OakCarousel = ({
       $justifyContent={"space-between"}
     >
       <OakFlex $overflow={"hidden"}>
-        <SlideContainer activeIndex={activeIndex} $transition={"standard-ease"}>
+        <SlideContainer
+          $activeIndex={activeIndex}
+          $transition={"standard-ease"}
+        >
           {content.map((item, index) => {
             return (
               <OakFlex
