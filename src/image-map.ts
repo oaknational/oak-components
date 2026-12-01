@@ -303,8 +303,7 @@ export const icons = {
   globe: "v1794928758/design-kit/icons/system/globe_smhagd.svg",
   "google-classroom":
     "v1794928758/design-kit/icons/system/google-classroom_qb3pol.svg",
-  "hamburger-menu":
-    "v1794928758/design-kit/icons/system/hamburger-menu_nq1gzo.svg",
+  hamburger: "v1796142045/design-kit/icons/system/hamburger_hirwuk.svg",
   hide: "v1794928758/design-kit/icons/system/hide_f5sbrj.svg",
   home: "v1794928758/design-kit/icons/system/home_sfbt4e.svg",
   image: "v1794928758/design-kit/icons/system/image_ghvyfk.svg",
