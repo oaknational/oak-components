@@ -50,6 +50,18 @@ export const WithFileSize: Story = {
   },
 };
 
+export const MediaClipsExample: Story = {
+  render: (args) => <OakResourceCard {...args} />,
+  args: {
+    iconName: "media-clips",
+    id: "download-card-clip-numbers",
+    value: "a test value",
+    title: "Pronouncing the vowels [a] [e] [i] in French",
+    description: "MP3",
+    subheading: "4 clips, 59 KB",
+  },
+};
+
 export const IsEditable: Story = {
   render: (args) => <OakResourceCard {...args} />,
   args: {
