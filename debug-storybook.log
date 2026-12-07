@@ -1,0 +1,24 @@
+[15:46:21.804] [INFO] storybook v10.6.5
+[15:46:22.612] [DEBUG] Getting package.json info for /Users/localadmin/Oak/oak-components/package.json...
+[15:46:23.025] [DEBUG] Serving static files from [36m.storybook/public[39m at [36m/[39m
+[15:46:23.025] [INFO] Starting...
+[15:46:23.457] [DEBUG] Starting preview..
+[15:46:23.467] [INFO] Addon-docs: using MDX3
+[15:46:23.469] [INFO] Using implicit CSS loaders
+[15:46:23.604] [INFO] Using SWC as compiler
+[15:46:23.698] [INFO] Using default Webpack5 setup
+[15:46:23.894] [DEBUG] Using tsconfig paths for react-docgen
+[15:46:28.973] [DEBUG] Change detection enabled.
+[15:46:28.979] [WARN] Force closed preview build
+[15:46:28.980] [ERROR] [38;2;241;97;97mError: listen EADDRINUSE: address already in use 127.0.0.1:6006[39m
+    at Server.setupListenHandle [as _listen2] (node:net:2390:16)
+    at listenInCluster (node:net:2499:12)
+    at node:net:2728:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+[15:46:28.980] [WARN] Broken build, fix the error above.
+You may need to refresh the browser.
+[15:46:29.107] [DEBUG] ChangeDetectionResolverFactory: '@tiptap/react' from '/Users/localadmin/Oak/oak-components/src/components/owa/teacher/OakTeacherNotesModal/OakTeacherNotesModal.stories.tsx' unresolved ("." is not exported under the conditions ["webpack", "development", "browser"] from package /Users/localadmin/Oak/oak-components/node_modules/@tiptap/react (see exports field in /Users/localadmin/Oak/oak-components/node_modules/@tiptap/react/package.json))
+[15:46:29.107] [DEBUG] Could not resolve @tiptap/react from /Users/localadmin/Oak/oak-components/src/components/owa/teacher/OakTeacherNotesModal/OakTeacherNotesModal.stories.tsx
+[15:46:29.107] [DEBUG] ChangeDetectionResolverFactory: '@tiptap/starter-kit' from '/Users/localadmin/Oak/oak-components/src/components/owa/teacher/OakTeacherNotesModal/OakTeacherNotesModal.stories.tsx' unresolved ("." is not exported under the conditions ["webpack", "development", "browser"] from package /Users/localadmin/Oak/oak-components/node_modules/@tiptap/starter-kit (see exports field in /Users/localadmin/Oak/oak-components/node_modules/@tiptap/starter-kit/package.json))
+[15:46:29.107] [DEBUG] Could not resolve @tiptap/starter-kit from /Users/localadmin/Oak/oak-components/src/components/owa/teacher/OakTeacherNotesModal/OakTeacherNotesModal.stories.tsx
+[15:46:29.136] [DEBUG] Change detection graph built: 196 stories, 708 deps tracked, 147ms

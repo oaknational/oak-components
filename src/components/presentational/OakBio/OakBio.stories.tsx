@@ -44,3 +44,12 @@ export const WithoutImage: StoryObj<typeof meta> = {
     imageAlt: "",
   },
 };
+
+export const WithSlImage: StoryObj<typeof meta> = {
+  args: {
+    name: "Emily Gopaul",
+    imageSrc:
+      "http://localhost:3000/_next/image?url=https%3A%2F%2Fsanity-asset-cdn.thenational.academy%2Fimages%2Fcuvjke51%2Fproduction%2F4f80a3627af45b8abb8a7b2a1b92178d09a0eb1b-8192x5464.jpg&w=3840&q=75",
+    imageAlt: "Art and design subject lead picture",
+  },
+};
