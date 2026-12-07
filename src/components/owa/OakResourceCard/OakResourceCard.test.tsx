@@ -44,7 +44,7 @@ describe("OakResourceCard", () => {
         title={"TITLE"}
         description={"DESCRIPTION"}
         iconName={"books"}
-        fileSize={"FILE_SIZE"}
+        subheading={"FILE_SIZE"}
       />,
     );
     expect(container).toMatchSnapshot();

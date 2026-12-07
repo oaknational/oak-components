@@ -71,7 +71,7 @@ export const Default: Story = {
           iconName="book-steps"
           title="Lesson plan"
           description="PDF"
-          fileSize="245 KB"
+          subheading="245 KB"
         />
         <OakResourceCard
           id="presentation"
@@ -79,7 +79,7 @@ export const Default: Story = {
           iconName="slide-deck"
           title="Lesson presentation"
           description="PPTX"
-          fileSize="1.2 MB"
+          subheading="1.2 MB"
         />
         <OakResourceCard
           id="worksheet"
@@ -87,7 +87,7 @@ export const Default: Story = {
           iconName="worksheet"
           title="Student worksheet"
           description="PDF"
-          fileSize="180 KB"
+          subheading="180 KB"
         />
       </OakFlex>
     ),

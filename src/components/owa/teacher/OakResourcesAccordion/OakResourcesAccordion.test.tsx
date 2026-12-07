@@ -23,7 +23,7 @@ const defaultProps = {
         iconName="book-steps"
         title="Lesson plan"
         description="PDF"
-        fileSize="245KB"
+        subheading="245KB"
       />
       <OakResourceCard
         id="presentation"
@@ -31,7 +31,7 @@ const defaultProps = {
         iconName="slide-deck"
         title="Lesson presentation"
         description="PPTX"
-        fileSize="1.2MB"
+        subheading="1.2MB"
       />
     </OakFlex>
   ),
