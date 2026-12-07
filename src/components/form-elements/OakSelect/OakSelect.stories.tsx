@@ -34,6 +34,24 @@ export const Default: Story = {
   args: {},
 };
 
+export const Scrollable: Story = {
+  render: (args) => (
+    <OakSelect {...args} $display={"block"}>
+      <OakOption>one</OakOption>
+      <OakOption>two</OakOption>
+      <OakOption>three</OakOption>
+      <OakOption>four</OakOption>
+      <OakOption>five</OakOption>
+      <OakOption>six</OakOption>
+      <OakOption>seven</OakOption>
+      <OakOption>eight</OakOption>
+      <OakOption>nine</OakOption>
+      <OakOption>ten</OakOption>
+    </OakSelect>
+  ),
+  args: {},
+};
+
 export const Controlled: Story = {
   render: (args) => {
     const [, updateArgs] = useArgs();

@@ -70,7 +70,8 @@ export const NativeSelect = styled("select")<
     appearance: base-select;
     border-bottom-left-radius: ${parseBorderRadius("border-radius-s")};
     border-bottom-right-radius: ${parseBorderRadius("border-radius-s")};
-    overflow: visible;
+    max-height: 220px;
+    overflow-y: auto;
     ${borderStyle};
     ${colorStyle};
     border-top: none;
