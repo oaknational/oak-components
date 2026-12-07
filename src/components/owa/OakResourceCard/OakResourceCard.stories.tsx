@@ -34,7 +34,7 @@ export const Default: Story = {
     value: "a test value",
     title: "Fancy presentation",
     description: "PPTX",
-    fileSize: "1 MB",
+    subheading: "1 MB",
   },
 };
 
@@ -46,7 +46,7 @@ export const WithFileSize: Story = {
     value: "a test value",
     title: "Fancy presentation",
     description: "PPTX",
-    fileSize: "200 KB",
+    subheading: "200 KB",
   },
 };
 
@@ -58,7 +58,7 @@ export const IsEditable: Story = {
     value: "a test value",
     title: "Fancy presentation",
     description: "PPTX",
-    fileSize: "200 KB",
+    subheading: "200 KB",
     isEditable: true,
   },
 };
@@ -72,7 +72,7 @@ export const MultipleIcons: Story = {
     value: "a test value",
     title: "Resource bundle",
     description: ["PPTX", "PDF", "XLSX"],
-    fileSize: "1.4 MB",
+    subheading: "1.4 MB",
   },
 };
 
@@ -99,7 +99,7 @@ export const RadioGroup: Story = {
     iconName: "book-steps",
     title: "Fancy presentation",
     description: "PPTX",
-    fileSize: "200 KB",
+    subheading: "200 KB",
     isRadio: true,
   },
 };
@@ -123,7 +123,7 @@ export const WrappingHeight: Story = {
     iconName: "book-steps",
     value: "a test value",
     description: "PPTX",
-    fileSize: "200 KB",
+    subheading: "200 KB",
   },
 };
 
@@ -188,7 +188,7 @@ export const WithoutSelectionControl: Story = {
     iconName: "book-steps",
     value: "a test value",
     description: "PPTX",
-    fileSize: "200 KB",
+    subheading: "200 KB",
     showSelectionControl: false,
   },
 };

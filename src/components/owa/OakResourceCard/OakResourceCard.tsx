@@ -71,9 +71,9 @@ export type OakResourceCardProps = BaseCheckBoxProps & {
    */
   title: string;
   /**
-   * Optional file size content shown beneath the title.
+   * Optional subheading which can be used to show file sizes.
    */
-  fileSize?: string;
+  subheading?: string;
   /**
    * The file format(s) or description shown beneath the title.
    */
@@ -160,7 +160,7 @@ export const OakResourceCard = (props: OakResourceCardProps) => {
   const radioContext = useContext(RadioContext);
   const {
     title,
-    fileSize,
+    subheading,
     description,
     iconName,
     value,
@@ -228,9 +228,9 @@ export const OakResourceCard = (props: OakResourceCardProps) => {
             <OakBox id="resource-card-title" $font={"body-2-bold"}>
               {title}
             </OakBox>
-            {fileSize && (
+            {subheading && (
               <OakBox $font={"body-3"} $color={"text-subdued"}>
-                {fileSize}
+                {subheading}
               </OakBox>
             )}
             <OakFlex $alignItems={"center"} $gap={"spacing-8"}>
