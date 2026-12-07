@@ -31,10 +31,18 @@ export const NativeOption = styled("option")<
     parseFontWeight(props.$asDefault ? "body-2" : "body-2-bold")};
   border-radius: ${parseBorderRadius("border-radius-xs")};
 
-  &:focus {
+  &:checked:not(:disabled) {
+    background: ${parseColor("bg-inverted")};
+    color: ${parseColor("text-inverted")};
+  }
+
+  &:focus-visible {
     box-shadow: ${(props) =>
       props.$focusRingDropShadows
-        ?.map((dropShadow) => parseDropShadow(dropShadow))
+        ?.map((dropShadow) => {
+          const shadow = parseDropShadow(dropShadow);
+          return shadow && shadow !== "none" ? shadow : `inset ${shadow}`;
+        })
         .join(",") ?? "none"};
   }
 
@@ -44,7 +52,7 @@ export const NativeOption = styled("option")<
     cursor: not-allowed;
   }
 
-  &:active:not(:disabled) {
+  &:active:not(:disabled):not(:checked) {
     background: initial;
   }
 

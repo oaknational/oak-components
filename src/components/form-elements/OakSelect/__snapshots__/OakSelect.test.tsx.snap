@@ -23,7 +23,7 @@ exports[`OakSelect disabled select 1`] = `
   cursor: not-allowed;
 }
 
-.c3:focus {
+.c3:focus-visible {
   box-shadow: 0 0 0 0.125rem rgba(255, 229, 85, 100%),0 0 0 0.3rem rgba(87, 87, 87, 100%);
 }
 
@@ -32,7 +32,8 @@ exports[`OakSelect disabled select 1`] = `
   appearance: base-select;
   border-bottom-left-radius: 0.25rem;
   border-bottom-right-radius: 0.25rem;
-  overflow: visible;
+  max-height: 220px;
+  overflow-y: auto;
   border: 0.125rem solid;
   border-color: #222222;
   border-radius: 0.25rem;
@@ -138,8 +139,13 @@ exports[`OakSelect disabled select 1`] = `
   padding-bottom: 0.5rem;
 }
 
-.c4:focus {
-  box-shadow: 0 0 0 0.125rem rgba(255, 229, 85, 100%),0 0 0 0.3rem rgba(87, 87, 87, 100%);
+.c4:checked:not(:disabled) {
+  background: #222222;
+  color: #ffffff;
+}
+
+.c4:focus-visible {
+  box-shadow: inset 0 0 0 0.125rem rgba(255, 229, 85, 100%),inset 0 0 0 0.3rem rgba(87, 87, 87, 100%);
 }
 
 .c4:disabled {
@@ -148,7 +154,7 @@ exports[`OakSelect disabled select 1`] = `
   cursor: not-allowed;
 }
 
-.c4:active:not(:disabled) {
+.c4:active:not(:disabled):not(:checked) {
   background: initial;
 }
 
@@ -241,7 +247,7 @@ exports[`OakSelect highlighted select 1`] = `
   background: #ffe555;
 }
 
-.c3:focus {
+.c3:focus-visible {
   box-shadow: 0 0 0 0.125rem rgba(255, 229, 85, 100%),0 0 0 0.3rem rgba(87, 87, 87, 100%);
 }
 
@@ -250,7 +256,8 @@ exports[`OakSelect highlighted select 1`] = `
   appearance: base-select;
   border-bottom-left-radius: 0.25rem;
   border-bottom-right-radius: 0.25rem;
-  overflow: visible;
+  max-height: 220px;
+  overflow-y: auto;
   border: 0.125rem solid;
   border-color: #222222;
   border-radius: 0.25rem;
@@ -356,8 +363,13 @@ exports[`OakSelect highlighted select 1`] = `
   padding-bottom: 0.5rem;
 }
 
-.c4:focus {
-  box-shadow: 0 0 0 0.125rem rgba(255, 229, 85, 100%),0 0 0 0.3rem rgba(87, 87, 87, 100%);
+.c4:checked:not(:disabled) {
+  background: #222222;
+  color: #ffffff;
+}
+
+.c4:focus-visible {
+  box-shadow: inset 0 0 0 0.125rem rgba(255, 229, 85, 100%),inset 0 0 0 0.3rem rgba(87, 87, 87, 100%);
 }
 
 .c4:disabled {
@@ -366,7 +378,7 @@ exports[`OakSelect highlighted select 1`] = `
   cursor: not-allowed;
 }
 
-.c4:active:not(:disabled) {
+.c4:active:not(:disabled):not(:checked) {
   background: initial;
 }
 
@@ -458,7 +470,7 @@ exports[`OakSelect invalid select 1`] = `
   background: #ffffff;
 }
 
-.c3:focus {
+.c3:focus-visible {
   box-shadow: 0 0 0 0.125rem rgba(255, 229, 85, 100%),0 0 0 0.3rem rgba(87, 87, 87, 100%);
 }
 
@@ -467,7 +479,8 @@ exports[`OakSelect invalid select 1`] = `
   appearance: base-select;
   border-bottom-left-radius: 0.25rem;
   border-bottom-right-radius: 0.25rem;
-  overflow: visible;
+  max-height: 220px;
+  overflow-y: auto;
   border: 0.125rem solid;
   border-color: #dd0035;
   border-radius: 0.25rem;
@@ -573,8 +586,13 @@ exports[`OakSelect invalid select 1`] = `
   padding-bottom: 0.5rem;
 }
 
-.c4:focus {
-  box-shadow: 0 0 0 0.125rem rgba(255, 229, 85, 100%),0 0 0 0.3rem rgba(87, 87, 87, 100%);
+.c4:checked:not(:disabled) {
+  background: #222222;
+  color: #ffffff;
+}
+
+.c4:focus-visible {
+  box-shadow: inset 0 0 0 0.125rem rgba(255, 229, 85, 100%),inset 0 0 0 0.3rem rgba(87, 87, 87, 100%);
 }
 
 .c4:disabled {
@@ -583,7 +601,7 @@ exports[`OakSelect invalid select 1`] = `
   cursor: not-allowed;
 }
 
-.c4:active:not(:disabled) {
+.c4:active:not(:disabled):not(:checked) {
   background: initial;
 }
 
@@ -675,7 +693,7 @@ exports[`OakSelect optgroup select 1`] = `
   background: #ffffff;
 }
 
-.c3:focus {
+.c3:focus-visible {
   box-shadow: 0 0 0 0.125rem rgba(255, 229, 85, 100%),0 0 0 0.3rem rgba(87, 87, 87, 100%);
 }
 
@@ -684,7 +702,8 @@ exports[`OakSelect optgroup select 1`] = `
   appearance: base-select;
   border-bottom-left-radius: 0.25rem;
   border-bottom-right-radius: 0.25rem;
-  overflow: visible;
+  max-height: 220px;
+  overflow-y: auto;
   border: 0.125rem solid;
   border-color: #222222;
   border-radius: 0.25rem;
@@ -790,8 +809,13 @@ exports[`OakSelect optgroup select 1`] = `
   padding-bottom: 0.5rem;
 }
 
-.c5:focus {
-  box-shadow: 0 0 0 0.125rem rgba(255, 229, 85, 100%),0 0 0 0.3rem rgba(87, 87, 87, 100%);
+.c5:checked:not(:disabled) {
+  background: #222222;
+  color: #ffffff;
+}
+
+.c5:focus-visible {
+  box-shadow: inset 0 0 0 0.125rem rgba(255, 229, 85, 100%),inset 0 0 0 0.3rem rgba(87, 87, 87, 100%);
 }
 
 .c5:disabled {
@@ -800,7 +824,7 @@ exports[`OakSelect optgroup select 1`] = `
   cursor: not-allowed;
 }
 
-.c5:active:not(:disabled) {
+.c5:active:not(:disabled):not(:checked) {
   background: initial;
 }
 
@@ -941,7 +965,7 @@ exports[`OakSelect plain select 1`] = `
   background: #ffffff;
 }
 
-.c3:focus {
+.c3:focus-visible {
   box-shadow: 0 0 0 0.125rem rgba(255, 229, 85, 100%),0 0 0 0.3rem rgba(87, 87, 87, 100%);
 }
 
@@ -950,7 +974,8 @@ exports[`OakSelect plain select 1`] = `
   appearance: base-select;
   border-bottom-left-radius: 0.25rem;
   border-bottom-right-radius: 0.25rem;
-  overflow: visible;
+  max-height: 220px;
+  overflow-y: auto;
   border: 0.125rem solid;
   border-color: #222222;
   border-radius: 0.25rem;
@@ -1056,8 +1081,13 @@ exports[`OakSelect plain select 1`] = `
   padding-bottom: 0.5rem;
 }
 
-.c4:focus {
-  box-shadow: 0 0 0 0.125rem rgba(255, 229, 85, 100%),0 0 0 0.3rem rgba(87, 87, 87, 100%);
+.c4:checked:not(:disabled) {
+  background: #222222;
+  color: #ffffff;
+}
+
+.c4:focus-visible {
+  box-shadow: inset 0 0 0 0.125rem rgba(255, 229, 85, 100%),inset 0 0 0 0.3rem rgba(87, 87, 87, 100%);
 }
 
 .c4:disabled {
@@ -1066,7 +1096,7 @@ exports[`OakSelect plain select 1`] = `
   cursor: not-allowed;
 }
 
-.c4:active:not(:disabled) {
+.c4:active:not(:disabled):not(:checked) {
   background: initial;
 }
 
