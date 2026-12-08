@@ -2,7 +2,6 @@ import styled from "styled-components";
 
 import { NativeOptGroup } from "./NativeOptGroup";
 
-import { OakDropShadowToken } from "@/styles";
 import { parseColor } from "@/styles/helpers/parseColor";
 import { parseSpacing } from "@/styles/helpers/parseSpacing";
 import { paddingStyle, PaddingStyleProps } from "@/styles/utils/spacingStyle";
@@ -16,7 +15,6 @@ import { colorStyle, ColorStyleProps } from "@/styles/utils/colorStyle";
 export const NativeOption = styled("option")<
   PaddingStyleProps &
     ColorStyleProps & {
-      $focusRingDropShadows?: OakDropShadowToken[];
       $asDefault?: boolean;
     }
 >`
