@@ -132,7 +132,7 @@ exports[`OakSelect disabled select 1`] = `
   outline: none;
   font: 1rem;
   font-weight: 500;
-  border-radius: 0.125rem;
+  border-radius: 0.25rem;
   padding-left: 1rem;
   padding-right: 1rem;
   padding-top: 0.5rem;
@@ -145,7 +145,7 @@ exports[`OakSelect disabled select 1`] = `
 }
 
 .c4:focus-visible {
-  box-shadow: inset 0 0 0 0.125rem rgba(255, 229, 85, 100%),inset 0 0 0 0.3rem rgba(87, 87, 87, 100%);
+  box-shadow: inset 0 0 0 0.125rem #575757,inset 0 0 0 0.3rem #ffe555;
 }
 
 .c4:disabled {
@@ -356,7 +356,7 @@ exports[`OakSelect highlighted select 1`] = `
   outline: none;
   font: 1rem;
   font-weight: 500;
-  border-radius: 0.125rem;
+  border-radius: 0.25rem;
   padding-left: 1rem;
   padding-right: 1rem;
   padding-top: 0.5rem;
@@ -369,7 +369,7 @@ exports[`OakSelect highlighted select 1`] = `
 }
 
 .c4:focus-visible {
-  box-shadow: inset 0 0 0 0.125rem rgba(255, 229, 85, 100%),inset 0 0 0 0.3rem rgba(87, 87, 87, 100%);
+  box-shadow: inset 0 0 0 0.125rem #575757,inset 0 0 0 0.3rem #ffe555;
 }
 
 .c4:disabled {
@@ -579,7 +579,7 @@ exports[`OakSelect invalid select 1`] = `
   outline: none;
   font: 1rem;
   font-weight: 500;
-  border-radius: 0.125rem;
+  border-radius: 0.25rem;
   padding-left: 1rem;
   padding-right: 1rem;
   padding-top: 0.5rem;
@@ -592,7 +592,7 @@ exports[`OakSelect invalid select 1`] = `
 }
 
 .c4:focus-visible {
-  box-shadow: inset 0 0 0 0.125rem rgba(255, 229, 85, 100%),inset 0 0 0 0.3rem rgba(87, 87, 87, 100%);
+  box-shadow: inset 0 0 0 0.125rem #575757,inset 0 0 0 0.3rem #ffe555;
 }
 
 .c4:disabled {
@@ -802,7 +802,7 @@ exports[`OakSelect optgroup select 1`] = `
   outline: none;
   font: 1rem;
   font-weight: 500;
-  border-radius: 0.125rem;
+  border-radius: 0.25rem;
   padding-left: 1rem;
   padding-right: 1rem;
   padding-top: 0.5rem;
@@ -815,7 +815,7 @@ exports[`OakSelect optgroup select 1`] = `
 }
 
 .c5:focus-visible {
-  box-shadow: inset 0 0 0 0.125rem rgba(255, 229, 85, 100%),inset 0 0 0 0.3rem rgba(87, 87, 87, 100%);
+  box-shadow: inset 0 0 0 0.125rem #575757,inset 0 0 0 0.3rem #ffe555;
 }
 
 .c5:disabled {
@@ -1074,7 +1074,7 @@ exports[`OakSelect plain select 1`] = `
   outline: none;
   font: 1rem;
   font-weight: 500;
-  border-radius: 0.125rem;
+  border-radius: 0.25rem;
   padding-left: 1rem;
   padding-right: 1rem;
   padding-top: 0.5rem;
@@ -1087,7 +1087,7 @@ exports[`OakSelect plain select 1`] = `
 }
 
 .c4:focus-visible {
-  box-shadow: inset 0 0 0 0.125rem rgba(255, 229, 85, 100%),inset 0 0 0 0.3rem rgba(87, 87, 87, 100%);
+  box-shadow: inset 0 0 0 0.125rem #575757,inset 0 0 0 0.3rem #ffe555;
 }
 
 .c4:disabled {
