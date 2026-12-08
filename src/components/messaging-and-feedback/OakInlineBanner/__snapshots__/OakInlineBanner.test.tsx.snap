@@ -336,7 +336,7 @@ exports[`OakInlineBanner matches snapshot for banner with title 1`] = `
             data-nimg="fill"
             decoding="async"
             loading="lazy"
-            src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1709052869/icons/Icon_Info_vsx3xi.svg"
+            src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1794928758/design-kit/icons/system/info_onh2qk.svg"
             style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
           />
         </span>
@@ -371,7 +371,7 @@ exports[`OakInlineBanner matches snapshot for banner with title 1`] = `
                     data-nimg="fill"
                     decoding="async"
                     loading="lazy"
-                    src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1699895179/icons/xigimrbivcaxt4omxamp.svg"
+                    src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1794928758/design-kit/icons/system/cross_owmtup.svg"
                     style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
                   />
                 </span>
@@ -425,7 +425,7 @@ exports[`OakInlineBanner matches snapshot for banner with title 1`] = `
                   data-nimg="fill"
                   decoding="async"
                   loading="lazy"
-                  src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1707752509/icons/vk9xxxhnsltsickom6q9.svg"
+                  src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1794928758/design-kit/icons/system/chevron-right_qizi0v.svg"
                   style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
                 />
               </span>
@@ -791,7 +791,7 @@ exports[`OakInlineBanner matches snapshot for large variant banner 1`] = `
             data-nimg="fill"
             decoding="async"
             loading="lazy"
-            src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1709052869/icons/Icon_Info_vsx3xi.svg"
+            src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1794928758/design-kit/icons/system/info_onh2qk.svg"
             style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
           />
         </span>
@@ -826,7 +826,7 @@ exports[`OakInlineBanner matches snapshot for large variant banner 1`] = `
                     data-nimg="fill"
                     decoding="async"
                     loading="lazy"
-                    src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1699895179/icons/xigimrbivcaxt4omxamp.svg"
+                    src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1794928758/design-kit/icons/system/cross_owmtup.svg"
                     style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
                   />
                 </span>
@@ -880,7 +880,7 @@ exports[`OakInlineBanner matches snapshot for large variant banner 1`] = `
                   data-nimg="fill"
                   decoding="async"
                   loading="lazy"
-                  src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1707752509/icons/vk9xxxhnsltsickom6q9.svg"
+                  src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1794928758/design-kit/icons/system/chevron-right_qizi0v.svg"
                   style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
                 />
               </span>
@@ -1239,7 +1239,7 @@ exports[`OakInlineBanner matches snapshot for simple banner without title 1`] = 
             data-nimg="fill"
             decoding="async"
             loading="lazy"
-            src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1709052869/icons/Icon_Info_vsx3xi.svg"
+            src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1794928758/design-kit/icons/system/info_onh2qk.svg"
             style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
           />
         </span>
@@ -1274,7 +1274,7 @@ exports[`OakInlineBanner matches snapshot for simple banner without title 1`] = 
                     data-nimg="fill"
                     decoding="async"
                     loading="lazy"
-                    src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1699895179/icons/xigimrbivcaxt4omxamp.svg"
+                    src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1794928758/design-kit/icons/system/cross_owmtup.svg"
                     style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
                   />
                 </span>
@@ -1322,7 +1322,7 @@ exports[`OakInlineBanner matches snapshot for simple banner without title 1`] = 
                   data-nimg="fill"
                   decoding="async"
                   loading="lazy"
-                  src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1707752509/icons/vk9xxxhnsltsickom6q9.svg"
+                  src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1794928758/design-kit/icons/system/chevron-right_qizi0v.svg"
                   style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
                 />
               </span>

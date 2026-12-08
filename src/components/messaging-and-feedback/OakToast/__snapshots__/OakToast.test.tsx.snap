@@ -246,7 +246,7 @@ exports[`OakToast matches snapshot 1`] = `
           data-nimg="fill"
           decoding="async"
           loading="lazy"
-          src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1699895534/icons/Icon-Success_aiiprx.svg"
+          src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1794928758/design-kit/icons/system/success_uyvqm8.svg"
           style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
         />
       </span>
@@ -279,7 +279,7 @@ exports[`OakToast matches snapshot 1`] = `
                   data-nimg="fill"
                   decoding="async"
                   loading="lazy"
-                  src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1699895179/icons/xigimrbivcaxt4omxamp.svg"
+                  src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1794928758/design-kit/icons/system/cross_owmtup.svg"
                   style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
                 />
               </span>
@@ -292,7 +292,7 @@ exports[`OakToast matches snapshot 1`] = `
                   data-nimg="fill"
                   decoding="async"
                   loading="lazy"
-                  src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1699895179/icons/xigimrbivcaxt4omxamp.svg"
+                  src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1794928758/design-kit/icons/system/cross_owmtup.svg"
                   style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
                 />
               </span>
@@ -306,7 +306,7 @@ exports[`OakToast matches snapshot 1`] = `
                   data-nimg="fill"
                   decoding="async"
                   loading="lazy"
-                  src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1699895179/icons/xigimrbivcaxt4omxamp.svg"
+                  src="https://res.cloudinary.com/mock-cloudinary-cloud/image/upload/v1794928758/design-kit/icons/system/cross_owmtup.svg"
                   style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
                 />
               </span>
