@@ -10,3 +10,4 @@ allowBuilds:
 overrides:
   # 18.3 ref types break polymorphic forwardRef components; a second copy also conflicts
   "@types/react": 18.2.47
+  "postcss": ^8.5.34
