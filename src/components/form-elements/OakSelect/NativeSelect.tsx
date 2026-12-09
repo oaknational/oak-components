@@ -1,6 +1,6 @@
 import styled, { css } from "styled-components";
 
-import { OakUiRoleToken, OakDropShadowToken } from "@/styles";
+import { OakUiRoleToken } from "@/styles";
 import { parseColor } from "@/styles/helpers/parseColor";
 import { parseDropShadow } from "@/styles/helpers/parseDropShadow";
 import { borderStyle, BorderStyleProps } from "@/styles/utils/borderStyle";
@@ -12,7 +12,6 @@ export const NativeSelect = styled("select")<
   SpacingStyleProps &
     ColorStyleProps &
     BorderStyleProps & {
-      $focusRingDropShadows: OakDropShadowToken[];
       $hoverBackground?: OakUiRoleToken;
       $readOnly?: boolean;
       $readOnlyBorderColor?: OakUiRoleToken;
@@ -58,11 +57,10 @@ export const NativeSelect = styled("select")<
 
   border-radius: ${parseBorderRadius("border-radius-s")};
 
-  &:focus {
-    box-shadow: ${(props) =>
-      props.$focusRingDropShadows
-        .map((dropShadow) => parseDropShadow(dropShadow))
-        .join(",")};
+  &:focus-visible {
+    box-shadow:
+      ${parseDropShadow("drop-shadow-centered-lemon")},
+      ${parseDropShadow("drop-shadow-centered-grey")};
   }
 
   &::picker(select) {
@@ -70,7 +68,8 @@ export const NativeSelect = styled("select")<
     appearance: base-select;
     border-bottom-left-radius: ${parseBorderRadius("border-radius-s")};
     border-bottom-right-radius: ${parseBorderRadius("border-radius-s")};
-    overflow: visible;
+    max-height: 220px;
+    overflow-y: auto;
     ${borderStyle};
     ${colorStyle};
     border-top: none;
