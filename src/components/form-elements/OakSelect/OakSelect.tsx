@@ -5,7 +5,7 @@ import { NativeSelect } from "./NativeSelect";
 
 import { OakFlex } from "@/components/layout-and-structure/OakFlex";
 import { OakIcon } from "@/components/images-and-icons/OakIcon";
-import { OakDropShadowToken, OakUiRoleToken } from "@/styles";
+import { OakUiRoleToken } from "@/styles";
 import { DisplayStyleProps } from "@/styles/utils/displayStyle";
 
 export const IconUp = styled(OakFlex)`
@@ -70,7 +70,6 @@ export type OakSelectProps = {
   hoverBackground?: OakUiRoleToken;
   background?: OakUiRoleToken;
   borderColor?: OakUiRoleToken;
-  focusRingDropShadows?: OakDropShadowToken[];
   disabledBackgroundColor?: OakUiRoleToken;
   readOnlyBorderColor?: OakUiRoleToken;
   disabledColor?: OakUiRoleToken;
@@ -84,10 +83,6 @@ export function OakSelect({
   id,
   borderColor = "border-primary",
   readOnlyBorderColor = "border-neutral",
-  focusRingDropShadows = [
-    "drop-shadow-centered-lemon",
-    "drop-shadow-centered-grey",
-  ],
   background = "bg-primary",
   hoverBackground = "bg-neutral",
   disabledBackgroundColor = "bg-neutral",
@@ -136,7 +131,6 @@ export function OakSelect({
         $background={finalBackgroundColor}
         $borderColor={finalBorderColor}
         $pr={"spacing-56"}
-        $focusRingDropShadows={focusRingDropShadows}
         $ba="border-solid-m"
         disabled={!!props.disabled}
         $borderRadius="border-radius-s"
