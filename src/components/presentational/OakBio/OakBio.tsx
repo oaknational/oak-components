@@ -30,6 +30,7 @@ export function OakBio({
             $height="spacing-56"
             $borderRadius="border-radius-circle"
             $overflow="hidden"
+            $objectFit="cover"
           />
         </OakFlex>
       )}

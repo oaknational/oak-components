@@ -23,12 +23,30 @@ type Story = StoryObj<typeof OakSelect>;
 export const Default: Story = {
   render: (args) => (
     <OakSelect {...args} $display={"block"}>
-      <OakOption asDefault={true} selected={true} value="">
+      <OakOption asDefault={true} selected={true} disabled value="">
         Please choose an option
       </OakOption>
       <OakOption value="1">one</OakOption>
       <OakOption value="2">two</OakOption>
       <OakOption value="3">three</OakOption>
+    </OakSelect>
+  ),
+  args: {},
+};
+
+export const Scrollable: Story = {
+  render: (args) => (
+    <OakSelect {...args} $display={"block"}>
+      <OakOption>one</OakOption>
+      <OakOption>two</OakOption>
+      <OakOption>three</OakOption>
+      <OakOption>four</OakOption>
+      <OakOption>five</OakOption>
+      <OakOption>six</OakOption>
+      <OakOption>seven</OakOption>
+      <OakOption>eight</OakOption>
+      <OakOption>nine</OakOption>
+      <OakOption>ten</OakOption>
     </OakSelect>
   ),
   args: {},

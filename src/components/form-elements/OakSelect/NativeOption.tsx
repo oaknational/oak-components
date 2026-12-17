@@ -2,9 +2,7 @@ import styled from "styled-components";
 
 import { NativeOptGroup } from "./NativeOptGroup";
 
-import { OakDropShadowToken } from "@/styles";
 import { parseColor } from "@/styles/helpers/parseColor";
-import { parseDropShadow } from "@/styles/helpers/parseDropShadow";
 import { parseSpacing } from "@/styles/helpers/parseSpacing";
 import { paddingStyle, PaddingStyleProps } from "@/styles/utils/spacingStyle";
 import { parseBorderRadius } from "@/styles/helpers/parseBorderRadius";
@@ -17,7 +15,6 @@ import { colorStyle, ColorStyleProps } from "@/styles/utils/colorStyle";
 export const NativeOption = styled("option")<
   PaddingStyleProps &
     ColorStyleProps & {
-      $focusRingDropShadows?: OakDropShadowToken[];
       $asDefault?: boolean;
     }
 >`
@@ -29,13 +26,17 @@ export const NativeOption = styled("option")<
     parseFontSize(props.$asDefault ? "body-2" : "body-2-bold")};
   font-weight: ${(props) =>
     parseFontWeight(props.$asDefault ? "body-2" : "body-2-bold")};
-  border-radius: ${parseBorderRadius("border-radius-xs")};
+  border-radius: ${parseBorderRadius("border-radius-s")};
 
-  &:focus {
-    box-shadow: ${(props) =>
-      props.$focusRingDropShadows
-        ?.map((dropShadow) => parseDropShadow(dropShadow))
-        .join(",") ?? "none"};
+  &:checked:not(:disabled) {
+    background: ${parseColor("bg-inverted")};
+    color: ${parseColor("text-inverted")};
+  }
+
+  &:focus-visible {
+    box-shadow:
+      inset 0 0 0 0.125rem ${parseColor("border-neutral-stronger")},
+      inset 0 0 0 0.3rem ${parseColor("bg-decorative5-main")};
   }
 
   &:disabled {
@@ -44,7 +45,7 @@ export const NativeOption = styled("option")<
     cursor: not-allowed;
   }
 
-  &:active:not(:disabled) {
+  &:active:not(:disabled):not(:checked) {
     background: initial;
   }
 
